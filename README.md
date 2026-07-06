@@ -155,7 +155,7 @@ Output:
   "summary": "A science fiction film about humanity's search for a new home beyond Earth."
 }
 ```
-
+### Live Demo : https://llm-info-extractor-dbhdty5s7hcyi9qw9hjbfa.streamlit.app/
 ---
 
 ## 🎯 Future Improvements
